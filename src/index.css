@@ -42,3 +42,12 @@ body {
   /* Creates the subtle curve */
   transform: translateY(-50%) scaleY(3);
 }
+
+/* Hide scrollbar for mobile forecast */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
