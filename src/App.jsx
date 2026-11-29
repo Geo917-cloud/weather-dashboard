@@ -9,7 +9,7 @@ function App() {
   const [error, setError] = useState('');
 
   //  PASTE YOUR OPENWEATHERMAP API KEY HERE 
-  const API_KEY = '2d0a5be31158e8ff58ccdd8aee0fd91a';
+  const API_KEY = '753f73c977bdfdce38bfd8a8c643fe19';
 
   const fetchWeather = async (searchCity) => {
     if (!searchCity) return;
